@@ -16488,7 +16488,7 @@
     },
     {
       "tree": "scripts",
-      "aggregate_sha256": "6978539bd6075aeb61febbda6ad01677eadb1b88b118e17315e371b8d2b684db",
+      "aggregate_sha256": "36915de759a66a5775bfdd758eecb201db5e21557f74cb7fb71425dde4e7a62e",
       "files": [
         {
           "path": "scripts/apply-skill-allowed-tools.py",
@@ -16497,8 +16497,8 @@
         },
         {
           "path": "scripts/atomic-generated-file.mjs",
-          "sha256": "95cac067c096f11cfeb2ac2c5040097e3252d163100fc6eaabe155b81b089b54",
-          "bytes": 984
+          "sha256": "d42298b0cf18f6b5a6b718993d62d6573943c4de6003f8786e6b0b361141d2b4",
+          "bytes": 1121
         },
         {
           "path": "scripts/backfill-skill-metadata.py",
@@ -21267,5 +21267,5 @@
       "bytes": 4440
     }
   ],
-  "aggregate_sha256": "efa248241cd5fe564618c5ebae1d7116d107f79825c725cae334d257f1ee048b"
+  "aggregate_sha256": "6c4858084984daaf95e0b55ec5546b6acca18de38f78ab89fec4802d3b9e2415"
 }
