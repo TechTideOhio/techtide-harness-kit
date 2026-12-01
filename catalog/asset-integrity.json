@@ -21258,7 +21258,7 @@
     },
     {
       "path": "package.json",
-      "sha256": "adb0a4afbb51acde13747e98cb911d3118aea28d63e5df7f9205c13fe3d84ed4",
+      "sha256": "7164791db12fc4e9be456ed6eb7440c8662f2b9537de491cb16c3b2d1bf62fe0",
       "bytes": 7627
     },
     {
@@ -21267,5 +21267,5 @@
       "bytes": 4440
     }
   ],
-  "aggregate_sha256": "6c4858084984daaf95e0b55ec5546b6acca18de38f78ab89fec4802d3b9e2415"
+  "aggregate_sha256": "ef21cd48294fb4fc93cdd1153cb7db32159ef3cc1e393de13084367028fa1e6e"
 }
